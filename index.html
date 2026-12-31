@@ -8,14 +8,12 @@
   <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
   <script src="https://cdn.jsdelivr.net/gh/c-frame/aframe-extras@7.5.4/dist/aframe-extras.min.js"></script>
   <script>
-    // Start the animation when the card is found, reset it when the card is lost
+    // Play the animation once, the first time the card is found
     AFRAME.registerComponent('play-on-found', {
       init: function () {
         const model = this.el.querySelector('#model');
         this.el.addEventListener('targetFound', () =>
           model.setAttribute('animation-mixer', 'loop: once; clampWhenFinished: true'));
-        this.el.addEventListener('targetLost', () =>
-          model.removeAttribute('animation-mixer'));
       }
     });
   </script>
