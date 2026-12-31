@@ -21,7 +21,7 @@
   </script>
 </head>
 <body>
-  <a-scene mindar-image="imageTargetSrc: ./targets.mind;"
+  <a-scene mindar-image="imageTargetSrc: ./targets.mind; filterMinCF: 0.0001; filterBeta: 1000; missTolerance: 10;"
            gltf-model="dracoDecoderPath: https://www.gstatic.com/draco/versioned/decoders/1.5.6/"
            vr-mode-ui="enabled: false"
            device-orientation-permission-ui="enabled: false">
